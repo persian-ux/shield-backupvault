@@ -1,0 +1,20 @@
+project:
+  name: Shield BackupVault
+  environment: development
+
+backup:
+  source_directory: /var/www/shield-demo
+  destination_directory: /home/persian/shield-backupvault/backups
+
+database:
+  type: mysql
+  name: shield_demo
+  host: localhost
+  port: 3306
+
+storage:
+  provider: minio
+  bucket: shield-backups
+
+logging:
+  directory: /home/persian/shield-backupvault/logs

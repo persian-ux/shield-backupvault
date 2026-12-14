@@ -1,0 +1,38 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets/
+.my.cnf
+
+# Backups and generated data
+backups/
+staging/
+logs/
+*.sql
+*.sql.enc
+*.tar.gz
+*.tar.gz.enc
+*.key
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.bak
+*.tmp
